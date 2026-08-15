@@ -1,6 +1,4 @@
-Here is your personalized project overview and `README.md` content formatted exactly like the example you provided, tailored specifically for your name, PRN, batch, and your **Iris dataset** implementation:
 
----
 
 # Neural Network from Scratch — Generative AI Lab
 **MIT Academy of Engineering, Alandi, Pune** · **Department of CSE (AIML)** · **Course:** Generative AI Lab · **Class:** T.Y. Tech
