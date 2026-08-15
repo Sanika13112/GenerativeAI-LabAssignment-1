@@ -56,7 +56,6 @@ Implement a feedforward neural network entirely from scratch in Python, using on
 * Training loss curves, confusion matrices, and parameter comparisons are all rendered inline in the notebook.
 
 ## Repository
-* **GitHub Repository Link:** [https://github.com/Sanika13112/your-repository-name](https://github.com/Sanika13112/) *(Replace `your-repository-name` with your actual repository name)*
-
+* **GitHub Repository Link:** https://github.com/Sanika13112/GenerativeAI-LabAssignment-1
 ## Declaration
 I, **Sanika Dhanaji Mane**, confirm that the work submitted in this assignment is my own and has been completed following academic integrity guidelines.
